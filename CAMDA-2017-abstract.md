@@ -1,4 +1,4 @@
-Studying viral and eukaryotic communities of urban ecosystems across US metropolitan areas
+Viral and eukaryotic communities of urban ecosystems across US metropolitan areas
 
 
 Serghei, Nathan, Igor, Eleazar, David
