@@ -34,8 +34,11 @@ The most widely-spread fungus present in every of 224 samples, was Pythium aphan
 Figure 2. The composition of fungi communities across US metropolitan areas. 
 
 
+In conclusion, we have used miCoP to obtain the composition of urban virome and eukaryome across multiple subways stations across US metropolitan areas.  We observe viruses are station-specific, suggesting that composition of virome is shared by location and human populations which are distinct across station. On another hand, eukaryome was composed of species several of those widely spread across vast majority of the station. Given the widespread of those species (e.g. Aspergillus and Pythium aphanidermatum), they can be claimed as typical North American urban eukaryome. Detection of a large number of eukaryotic species typical for soil and plans , suggest a link between an urabn and agricultural microbiome.  
 
-In conclusion, we have used miCoP to obtain composition of urban virome and eukaryome (based on fungi) across multiple subways stations across US metropolitan areas.  We observe viruses are station-specific, suggesting that composition of virome is shared by location and human populations which are distinct across station. On another hand, eukaryome was    
+
+
+
 
 
 
